@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoption Registration | Little Paws Sanctuary</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🐾 Little Paws <span>Sanctuary</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pets.html">Adopt</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="register-section">
+
+    <h1>Adoption Application ❤️</h1>
+    <p>You're one step closer to finding your best friend!</p>
+
+    <form id="adoptionForm">
+
+        <label>Your Full Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone" required>
+
+        <label>Selected Pet</label>
+        
+<label for="pet">Select Pet</label>
+
+<input
+    type="text"
+    id="pet"
+    list="petOptions"
+    placeholder="Type or choose a pet"
+    required
+>
+
+<datalist id="petOptions">
+    <option value="Buddy">
+    <option value="Luna">
+    <option value="Charlie">
+    <option value="Bella">
+    <option value="Milo">
+    <option value="Coco">
+    <option value="Snowball">
+    <option value="Fluffy">
+    <option value="Thumper">
+    <option value="Kiwi">
+    <option value="Sunny">
+    <option value="Rio">
+    <option value="Peanut">
+    <option value="Oreo">
+    <option value="Nibbles">
+</datalist>
+
+
+        <label>Your Address</label>
+        <textarea id="address" required></textarea>
+
+        <label>Why do you want to adopt?</label>
+        <textarea id="reason" required></textarea>
+
+        <button type="submit" class="btn">
+            Submit Application ❤️
+        </button>
+
+    </form>
+
+    <div id="successMessage"></div>
+
+</section>
+
+<footer>
+    <p>© 2026 Little Paws Sanctuary 🐾</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

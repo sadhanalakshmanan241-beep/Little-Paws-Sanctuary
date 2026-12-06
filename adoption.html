@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adoption | Little Paws Sanctuary</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .adoption-hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(135deg, #fbe5df, #fff5e8);
+        }
+
+        .adoption-hero h1 {
+            color: #395c3e;
+            font-size: 42px;
+        }
+
+        .adoption-hero p {
+            margin: 15px auto;
+            max-width: 600px;
+            color: #665b51;
+            line-height: 1.8;
+        }
+
+        .adoption-content {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .adoption-content h2 {
+            text-align: center;
+            color: #395c3e;
+            margin-bottom: 30px;
+        }
+
+        .adoption-steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .step-card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+        }
+
+        .step-card .emoji {
+            font-size: 45px;
+        }
+
+        .step-card h3 {
+            color: #395c3e;
+            margin: 15px 0;
+        }
+
+        .step-card p {
+            color: #777;
+            line-height: 1.7;
+        }
+
+        .adoption-note {
+            background: #edf3e8;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .adoption-note h3 {
+            color: #395c3e;
+        }
+
+        .adoption-note p {
+            line-height: 1.8;
+            color: #665b51;
+        }
+
+        .adoption-action {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        @media(max-width: 768px) {
+            .adoption-steps {
+                grid-template-columns: 1fr;
+            }
+
+            .adoption-hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        🐾 Little Paws <span>Sanctuary</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="pets.html">Pets</a>
+        <a href="about.html">About</a>
+        <a href="adoption.html">Adoption</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+
+<section class="adoption-hero">
+    <h1>Give Them a Forever Home ❤️</h1>
+
+    <p>
+        Every little paw deserves love, care and a family.
+        Start your adoption journey with Little Paws Sanctuary
+        and discover your perfect furry companion.
+    </p>
+
+    <a href="pets.html" class="btn">Meet Our Pets 🐾</a>
+</section>
+
+<section class="adoption-content">
+
+<div class="adoption-note">
+    <h2>My Adoption Applications </h2>
+
+    <div id="applicationHistory"></div>
+</div>
+<script src="js/script.js"></script>
+
+    <h2>How Adoption Works</h2>
+
+    <div class="adoption-steps">
+
+        <div class="step-card">
+            <div class="emoji">🐶</div>
+            <h3>1. Choose Your Pet</h3>
+            <p>
+                Explore our pet gallery and discover dogs,
+                cats, rabbits, birds and other adorable companions.
+            </p>
+        </div>
+
+        <div class="step-card">
+            <div class="emoji">📝</div>
+            <h3>2. Apply for Adoption</h3>
+            <p>
+                Fill out the adoption registration form
+                with your contact details and reason for adoption.
+            </p>
+        </div>
+
+        <div class="step-card">
+            <div class="emoji">🏡</div>
+            <h3>3. Welcome Home</h3>
+            <p>
+                Adoption applications can be reviewed to
+                ensure every pet receives a loving and responsible home.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="adoption-note">
+        <h3>Our Promise to Every Little Paw 🌿</h3>
+
+        <p>
+            We believe adoption is more than bringing an animal home.
+            It is a commitment to kindness, patience, care and love.
+            Every animal deserves a safe and happy future.
+        </p>
+    </div>
+
+    <div class="adoption-action">
+        <h2>Ready to Find Your Best Friend?</h2>
+
+        <a href="pets.html" class="btn">Explore Available Pets</a>
+
+        <br><br>
+
+        <a href="register.html" class="btn">Start Adoption Registration ❤️</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Little Paws Sanctuary | Every Paw Deserves Love 🐾</p>
+</footer>
+
+</body>
+</html>
